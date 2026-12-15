@@ -22,4 +22,4 @@ Once implementation is available, documentation can describe how to install and 
 
 ## License
 
-The existing MIT license is included in [LICENSE](LICENSE).}
+The repository includes the MIT license in LICENSE.
