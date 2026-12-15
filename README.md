@@ -22,4 +22,4 @@ Once implementation is available, documentation can describe how to install and 
 
 ## License
 
-Reachkit includes an [MIT License](LICENSE).}
+The existing MIT license is included in [LICENSE](LICENSE).}
