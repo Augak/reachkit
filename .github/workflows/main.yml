@@ -1,1 +1,20 @@
+name: Documentation checks
 
+on:
+  push:
+    branches: [main, "docs/**"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  documentation:
+    name: Validate README links and SVG assets
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Validate documentation files
+        run: python3 .github/scripts/check_docs.py

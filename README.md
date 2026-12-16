@@ -7,7 +7,7 @@ The repository description presents Reachkit as a way to find where a connection
 
 ## Project status
 
-The default branch currently has no application source code, test suite, setup instructions, or genuine screenshots. The product description above records the project’s stated aim; there is not yet an implementation here that this README can verify or demonstrate. The banner above is original concept artwork, not a screenshot of a working product. This page does not invent install commands, supported platforms, diagnostic steps, or privacy guarantees beyond the repository description.
+The default branch currently has no application source code, application test suite, setup instructions, or genuine product screenshots. A lightweight CI check validates this README’s local file references and the project SVGs only; it does not test product behavior. The product description above records the project’s stated aim; there is not yet an implementation here that this README can verify or demonstrate. The banner above is original concept artwork, not a screenshot of a working product. This page does not invent install commands, supported platforms, diagnostic steps, or privacy guarantees beyond the repository description.
 
 ## Described goals
 
